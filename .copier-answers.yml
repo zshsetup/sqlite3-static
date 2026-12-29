@@ -1,7 +1,8 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 description: Static build of the sqlite3 shell with the SQLite library linked in
+forge: github
 github_org: zshsetup
 project_name: sqlite3-static
 project_slug: sqlite3_static
